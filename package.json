@@ -1,0 +1,16 @@
+{
+  "name": "trivia-game",
+  "version": "1.0.0",
+  "description": "",
+  "main": "trivia.js",
+  "type": "module",
+  "scripts": {
+    "start": "node trivia.js"
+  },
+  "dependencies": {
+    "inquirer": "^9.3.8"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
